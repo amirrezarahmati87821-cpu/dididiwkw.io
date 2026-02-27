@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نوکسن شاپ | خدمات دیجیتال</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Vazirmatn',sans-serif;direction:rtl;background:#f5f5f5;overflow-x:hidden;}
+
+/* ===== LOADER ===== */
+#loader{position:fixed;width:100%;height:100%;background:linear-gradient(135deg,#6a11cb,#2575fc);display:flex;justify-content:center;align-items:center;flex-direction:column;z-index:9999;overflow:hidden;transition:opacity .6s ease, visibility .6s ease;}
+#loader.hide{opacity:0;visibility:hidden;}
+#typing{color:#fff;font-size:38px;font-weight:bold;z-index:2;}
+
+/* ===== HEADER ===== */
+header{background:#fff;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 3px 10px rgba(0,0,0,0.1);position:sticky;top:0;z-index:1000;}
+.logo{font-weight:bold;font-size:22px;color:#6a11cb}
+
+/* ===== HERO ===== */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#6a11cb,#2575fc);color:#fff;text-align:center;padding:120px 20px;}
+.hero-text{font-size:36px;margin-bottom:15px;position:relative;animation:floatText 2s ease-in-out infinite alternate;}
+.hero-subtext{font-size:18px;position:relative;animation:floatText 2.5s ease-in-out infinite alternate;}
+@keyframes floatText{0%{transform:translateY(0px);}100%{transform:translateY(-12px);}}
+#particles{position:absolute;top:0;left:0;width:100%;height:100%;z-index:0;}
+.hero-text, .hero-subtext{position:relative;z-index:1;}
+
+/* ===== VIRTUAL PRODUCTS INFO ===== */
+.virtual-products-info{padding:40px 5%;}
+.virtual-products-info .info-box{max-width:900px;margin:auto;padding:20px;background:#fff;border-radius:15px;box-shadow:0 8px 20px rgba(0,0,0,0.08);text-align:right;}
+.virtual-products-info h2{color:#6a11cb;font-size:24px;margin-bottom:15px;font-weight:bold;}
+.virtual-products-info p{color:#444;line-height:1.8;font-size:15px;}
+
+/* ===== PRODUCTS ===== */
+.products{padding:60px 5%;display:grid;grid-template-columns:repeat(4,1fr);gap:25px;}
+.card{background:#fff;padding:25px;border-radius:18px;box-shadow:0 8px 20px rgba(0,0,0,0.08);display:flex;flex-direction:column;justify-content:space-between;min-height:420px;transition:.3s;text-align:center;}
+.card:hover{transform:translateY(-6px);box-shadow:0 15px 30px rgba(0,0,0,0.15);}
+.card img{width:110px;height:110px;object-fit:contain;margin:0 auto 15px;}
+.card h3{margin-bottom:10px;}
+.card p{font-size:14px;margin-bottom:10px;}
+.price{font-weight:bold;color:#6a11cb;margin-bottom:15px;}
+.buy-btn{padding:12px;border-radius:12px;background:linear-gradient(45deg,#6a11cb,#2575fc);color:#fff;font-weight:bold;text-decoration:none;transition:.3s;display:block;}
+.buy-btn:hover{transform:scale(1.05);}
+.buy-btn:active{transform:scale(0.95);}
+
+/* ===== ABOUT ===== */
+.about{background:#fff;padding:60px 8%;margin-top:40px;text-align:center;}
+.about h2{font-size:28px;color:#6a11cb;margin-bottom:20px;}
+.about p{max-width:800px;margin:auto;line-height:2;color:#444;}
+
+/* ===== FOOTER ===== */
+footer{background:#333;color:#fff;padding:25px 5%;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:20px;}
+footer a{color:#ffd700;text-decoration:none;}
+.footer-icons{display:flex;gap:15px;justify-content:center;align-items:center;margin-top:10px;}
+.footer-icons img{height:50px;width:50px;object-fit:contain;transition:.3s;}
+.footer-icons img:hover{transform:scale(1.1);}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1200px){.products{grid-template-columns:repeat(3,1fr);}}
+@media(max-width:900px){.products{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:600px){.products{grid-template-columns:1fr;}
+#typing{font-size:26px}
+.hero-text{font-size:28px}
+.hero-subtext{font-size:16px}
+footer{flex-direction:column;gap:15px;}
+.footer-icons{flex-wrap:wrap;gap:10px;}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+<div id="typing"></div>
+</div>
+
+<header>
+<div class="logo">نوکسن شاپ</div>
+</header>
+
+<section class="hero">
+<canvas id="particles"></canvas>
+<h1 class="hero-text">خدمات حرفه‌ای دیجیتال</h1>
+<p class="hero-subtext">ارائه خدمات روبیکا، تلگرام، اینستاگرام، طراحی سایت و کانفینگ گیمینگ</p>
+</section>
+
+<!-- توضیح درباره اهمیت محصولات مجازی -->
+<section class="virtual-products-info">
+  <div class="info-box">
+    <h2>چرا باید از محصولات مجازی استفاده کنیم؟</h2>
+    <p>استفاده از محصولات مجازی، از جمله خدمات شبکه‌های اجتماعی، اکانت‌های پریمیوم، ابزارهای دیجیتال و سرویس‌های خودکار، امروز به یکی از مؤثرترین روش‌های رشد کسب‌وکار و مدیریت برند تبدیل شده است. این محصولات مزایای متعددی دارند:
+<br><br>
+<strong>1. صرفه‌جویی در زمان و هزینه:</strong> خدمات به‌صورت خودکار و فوری ارائه می‌شوند.
+<br><br>
+<strong>2. دسترسی سریع و جهانی:</strong> بدون محدودیت جغرافیایی می‌توانید سفارش دهید و نتیجه را مشاهده کنید.
+<br><br>
+<strong>3. افزایش بازدهی و دیده شدن:</strong> افزایش سین، عضو یا لایک باعث ارتقای اعتبار شبکه‌های اجتماعی و جذب مخاطب واقعی می‌شود.
+<br><br>
+<strong>4. انعطاف‌پذیری و تنوع:</strong> محصولات مجازی متنوع هستند و می‌توانید متناسب با نیاز خود، هر سرویس یا بسته‌ای را انتخاب کنید.
+<br><br>
+<strong>5. امنیت و کنترل بهتر:</strong> خدمات معتبر تجربه‌ای امن و مطمئن فراهم می‌کنند.
+<br><br>
+به همین دلیل، استفاده از محصولات مجازی به شما کمک می‌کند که در زمان کمتر، با هزینه کمتر، به اهداف کسب‌وکار برسید و حضور آنلاین خود را تقویت کنید.</p>
+  </div>
+</section>
+
+<section class="products">
+
+<!-- محصولات روبیکا -->
+<div class="card">
+<img src="https://s.cafebazaar.ir/images/icons/ir.rubx.bapp_512x512.png">
+<h3>سین روبیکا</h3>
+<p>افزایش سین کانال شما</p>
+<div class="price">29 هزار تومان هر 1000 عدد</div>
+<a href="https://t.me/Noxen_Shop" target="_blank" class="buy-btn">خرید</a>
+</div>
+
+<div class="card">
+<img src="https://s.cafebazaar.ir/images/icons/ir.rubx.bapp_512x512.png">
+<h3>عضو واقعی روبیکا</h3>
+<p>افزایش اعضای فعال و واقعی</p>
+<div class="price">80 هزار تومان هر 1000 عدد</div>
+<a href="https://t.me/Noxen_Shop" target="_blank" class="buy-btn">خرید</a>
+</div>
+
+<div class="card">
+<img src="https://s.cafebazaar.ir/images/icons/ir.rubx.bapp_512x512.png">
+<h3>عضو فیک روبیکا</h3>
+<p>افزایش سریع اعضای فیک</p>
+<div class="price">60 هزار تومان هر 1000 عدد</div>
+<a href="https://t.me/Noxen_Shop" target="_blank" class="buy-btn">خرید</a>
+</div>
+
+<!-- محصولات تلگرام -->
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_dbOUeCrOBe-mkfGD-fEjQNECJrkromWTYg&s">
+<h3>سلف تلگرام</h3>
+<p>ارسال خودکار سلف تلگرام با کیفیت بالا</p>
+<div class="price">79 هزار تومان (ماهانه)</div>
+<a href="https://t.me/Noxen_Shop" target="_blank" class="buy-btn">خرید</a>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_dbOUeCrOBe-mkfGD-fEjQNECJrkromWTYg&s">
+<h3>اکانت پریمیوم تلگرام</h3>
+<p>اکانت ۳ ماهه برای استفاده حرفه‌ای از امکانات تلگرام</p>
+<div class="price">2,590 تومان</div>
+<a href="https://t.me/Noxen_Shop" target="_blank" class="buy-btn">خرید</a>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_dbOUeCrOBe-mkfGD-fEjQNECJrkromWTYg&s">
+<h3>شماره مجازی تلگرام</h3>
+<p>شماره مجازی قابل استفاده برای تلگرام (قیمت بستگی به کشور دارد)</p>
+<div class="price">قیمت متغیر بر اساس کشور</div>
+<a href="https://t.me/Noxen_Shop" target="_blank" class="buy-btn">خرید</a>
+</div>
+
+<!-- کانفینگ گیمینگ -->
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_dbOUeCrOBe-mkfGD-fEjQNECJrkromWTYg&s">
+<h3>کانفینگ ویتوری</h3>
+<p>کانفینگ حرفه‌ای با حجم 20 گیگ</p>
+<div class="price">69 هزار تومان</div>
+<a href="https://t.me/Noxen_Shop" target="_blank" class="buy-btn">خرید</a>
+</div>
+
+<!-- اینستاگرام -->
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Gw7IBJLMUyRTb90I2sM7-eOKLnQbXec3EA&s">
+<h3>فالور اینستاگرام</h3>
+<p>افزایش تعداد فالور واقعی و فعال برای اکانت شما</p>
+<div class="price">135 هزار تومان هر 1000 فالور</div>
+<a href="https://t.me/Noxen_Shop" target="_blank" class="buy-btn">خرید</a>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Gw7IBJLMUyRTb90I2sM7-eOKLnQbXec3EA&s">
+<h3>کامنت اینستاگرام</h3>
+<p>افزایش تعداد کامنت واقعی برای پست‌ها</p>
+<div class="price">80 هزار تومان هر 100 عدد</div>
+<a href="https://t.me/Noxen_Shop" target="_blank" class="buy-btn">خرید</a>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Gw7IBJLMUyRTb90I2sM7-eOKLnQbXec3EA&s">
+<h3>لایک اینستاگرام</h3>
+<p>افزایش تعداد لایک واقعی برای پست‌ها</p>
+<div class="price">15 هزار تومان هر 100 عدد</div>
+<a href="https://t.me/Noxen_Shop" target="_blank" class="buy-btn">خرید</a>
+</div>
+
+<!-- طراحی سایت -->
+<div class="card">
+<img src="https://files.virgool.io/upload/users/16103/posts/xwgg5qw3fr1x/gcbpjdxnsln2.png">
+<h3>طراحی سایت</h3>
+<p>طراحی اختصاصی و واکنش‌گرا مناسب کسب‌وکار شما</p>
+<div class="price">بستگی به نوع پروژه دارد</div>
+<a href="https://t.me/Noxen_Shop" target="_blank" class="buy-btn">خرید</a>
+</div>
+
+</section>
+
+<section class="about">
+<h2>درباره ما</h2>
+<p>
+نوکسن شاپ یک مجموعه فعال در حوزه خدمات دیجیتال و شبکه‌های اجتماعی است که با هدف ارائه خدمات سریع، مطمئن و باکیفیت فعالیت می‌کند. 
+ما با تمرکز بر رضایت مشتریان، انواع خدمات مرتبط با روبیکا، تلگرام، اینستاگرام، طراحی سایت و کانفینگ گیمینگ را با بهترین قیمت و پشتیبانی واقعی ارائه می‌دهیم.
+<br><br>
+اولویت ما سرعت انجام سفارش، کیفیت خدمات و پاسخگویی منظم به مشتریان است. در نوکسن شاپ تلاش می‌کنیم تجربه‌ای ساده، امن و حرفه‌ای از خرید خدمات دیجیتال را برای شما فراهم کنیم.
+اعتماد شما سرمایه ماست و همیشه در مسیر پیشرفت و ارتقای کیفیت خدمات قدم برمی‌داریم.
+</p>
+</section>
+
+<footer>
+  <div style="text-align:center;">
+    <p>پشتیبانی تلگرام: <a href="https://t.me/Noxen_Shop" target="_blank">t.me/Noxen_Shop</a></p>
+  </div>
+  <div class="footer-icons">
+    <a href="#"><img src="https://asangem.com/wp-content/uploads/2023/11/icon1-150x150.png" alt="آیکون1"></a>
+    <a href="#"><img src="https://asangem.com/wp-content/uploads/2023/11/icon3-150x150.png" alt="آیکون3"></a>
+    <a href="#"><img src="https://asangem.com/wp-content/uploads/2023/11/icon5-150x150.png" alt="آیکون5"></a>
+    <a href="https://www.enamad.ir/" target="_blank"><img src="https://trustseal.enamad.ir/logo.png" alt="نماد اعتماد الکترونیکی"></a>
+  </div>
+</footer>
+
+<script>
+// Typing loader
+const text="نوکسن شاپ";
+const typing=document.getElementById("typing");
+let i=0;
+function type(){if(i<text.length){typing.textContent+=text[i];i++;setTimeout(type,50);}else{setTimeout(()=>{document.getElementById("loader").classList.add("hide");},300);}}
+window.addEventListener("load",()=>{setTimeout(type,100);});
+
+// Particles
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight/2;
+let particlesArray = [];
+class Particle{constructor(){this.x=Math.random()*canvas.width;this.y=Math.random()*canvas.height;this.size=Math.random()*3+1;this.speedX=(Math.random()-0.5)*1;this.speedY=(Math.random()-0.5)*1;}update(){this.x+=this.speedX;this.y+=this.speedY;if(this.size>0.2)this.size-=0.01;}draw(){ctx.fillStyle='rgba(255,255,255,0.7)';ctx.beginPath();ctx.arc(this.x,this.y,this.size,0,Math.PI*2);ctx.fill();}}
+function init(){particlesArray=[];for(let i=0;i<70;i++){particlesArray.push(new Particle());}}
+function animate(){ctx.clearRect(0,0,canvas.width,canvas.height);particlesArray.forEach(p=>{p.update();p.draw();});requestAnimationFrame(animate);}
+window.addEventListener('resize',()=>{canvas.width=window.innerWidth;canvas.height=window.innerHeight/2;init();});
+init();animate();
+</script>
+
+</body>
+</html>
